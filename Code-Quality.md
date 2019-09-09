@@ -6,4 +6,5 @@
     
 To maintain the quality of code we can make use of: 
 * Static code analysis tool: These tools scans the code and find potential bugs/vulnerabilities in the code. PMD and Findbugs can be used to find any dead code, large methods, unused variables or blocks of code that may throw any runtime exceptions. 
-* Code reviews: reviewing the code over a PR or using tools like Code collaborator helps the reviewers inspect the code before the code gets merged. For documenting the REST services tools like Swagger can be used.
+* Code reviews: reviewing the code over a PR or using tools like Code collaborator helps the reviewers inspect the code before the code gets merged. 
+* For documenting the REST services tools like Swagger can be used.
