@@ -6,3 +6,5 @@
 * Developers should integrate the code changes to master regularly. Instead of pushing one big commit at once, the commits should be small and logical.
 * With CD, we can ship the changes faster to production. CI generates the artifacts and CD will deploy this same artifact to multiple environments.
 * The deployment should be done with small changes regularly, instead of accumulating many changes.
+* All the environments like dev, stage, QA should mirror the production environment as much as possible.
+* Tools like Jenkins, Circle CI can be used to create CI CD pipelines.
